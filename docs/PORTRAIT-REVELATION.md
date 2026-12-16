@@ -1,0 +1,3 @@
+# M6 — Portrait Revelation
+
+Approved diptych: RECTO smiling unmasked portrait (Humanitas); VERSO bowed closed-visor guardian (Fortitudo). Gold frame and black-gold frame respectively. Public edition contains only symbolic placeholders, inscription, reverse and lion reveal, with six symbolic notes. No private images, names or letter in public assets. Private edition must be offline or authenticated server-side; CSS hiding is not security. Selected supplied copies are 768 × 1024 RGB, 3:4; print quality and original master resolution pending. Armour is cross-period artistic interpretation. Gift and portrait consent remain pending.
