@@ -38,3 +38,6 @@
 - Initial bilingual landing page, symbolic crown and interactive letter placeholder.
 - Base responsive CSS and project documentation.
 - No personal assets or private correspondence.
+
+## 0.7.0
+- Public symbolic portrait reveal, two frames, lion, inscription and reverse, six symbolic notes. Private assets excluded; browser acceptance pending.
