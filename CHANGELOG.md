@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.2
+- Mobile-only full-width manuscript at widths up to 600px; remove decorative outer frame and reduce gutters to 10px.
+- Improve mobile Chinese text and navigation touch targets; desktop unchanged.
+- Mobile browser acceptance pending.
+
 ## 0.4.1
 - Widen desktop charter and chapter text; reduce mobile outer and inner gutters.
 - Preserve seal, oath, chapter navigation and private-content boundaries.
