@@ -1,3 +1,1 @@
-const button=document.querySelector('#open');
-const letter=document.querySelector('#letter');
-if(button&&letter){letter.hidden=true;button.hidden=false;button.addEventListener('click',()=>{const open=letter.hidden;letter.hidden=!open;button.setAttribute('aria-expanded',String(open));button.textContent=open?'Close the letter · 關閉密函':'Break the seal · 開啟密函';});}
+const seal=document.querySelector('#open');const oath=document.querySelector('#letter');if(seal&&oath){oath.hidden=true;seal.hidden=false;seal.addEventListener('click',()=>{if(seal.disabled)return;seal.classList.add('opened');seal.setAttribute('aria-expanded','true');seal.querySelector('.seal-label').textContent='SUB SIGILLO FIDEI';seal.querySelector('.seal-zh').textContent='密約已啟';oath.hidden=false;oath.querySelector('h2').focus({preventScroll:true});oath.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});seal.disabled=true;});}
