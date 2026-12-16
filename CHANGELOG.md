@@ -44,3 +44,6 @@
 
 ## 0.7.1
 - Royal decree and lion controls; visible closed curtains, reversible reveal, reduced motion; private assets excluded.
+
+## 0.8.0
+- Anonymous private envelope, parchment reveal and FINIS inscription. Private correspondence and portraits excluded. Music deferred.
