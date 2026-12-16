@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0
+- Chapter-by-chapter reading, optional full chronicle, local resume and reduced motion.
+- Sequential oath reveal and symbolic portrait placeholder; no private assets.
+- Responsive layout retained; browser acceptance pending.
+
 ## 0.4.2
 - Mobile-only full-width manuscript at widths up to 600px; remove decorative outer frame and reduce gutters to 10px.
 - Improve mobile Chinese text and navigation touch targets; desktop unchanged.
