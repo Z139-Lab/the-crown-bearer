@@ -41,3 +41,6 @@
 
 ## 0.7.0
 - Public symbolic portrait reveal, two frames, lion, inscription and reverse, six symbolic notes. Private assets excluded; browser acceptance pending.
+
+## 0.7.1
+- Royal decree and lion controls; visible closed curtains, reversible reveal, reduced motion; private assets excluded.
