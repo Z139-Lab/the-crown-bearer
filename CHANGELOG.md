@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0
+- Deepen seven bilingual chapters and add expandable historical and interpretive notes with institutional sources.
+- Correct unverified modern allegory attribution; preserve oath and private boundaries.
+- Retain M4 JavaScript and responsive layout; browser acceptance pending.
+
 ## 0.5.0
 - Chapter-by-chapter reading, optional full chronicle, local resume and reduced motion.
 - Sequential oath reveal and symbolic portrait placeholder; no private assets.
