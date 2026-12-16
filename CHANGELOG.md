@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.1
+- Widen desktop charter and chapter text; reduce mobile outer and inner gutters.
+- Preserve seal, oath, chapter navigation and private-content boundaries.
+- Browser acceptance pending.
+
+## 0.4.0
+- Seven bilingual chapters, index and previous/next navigation.
+- Seal reveals the chronicle; direct chapter links supported.
+- Private portrait and letter withheld.
+
 ## 0.3.0
 - Covenant redesign: obsidian grain, engraved crown, wax seal, one-way opening, numbered bilingual articles and Latin colophon.
 - External Google Fonts with local fallbacks; no private assets.
